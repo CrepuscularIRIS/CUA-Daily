@@ -431,3 +431,6 @@
 - L2 inc-l2-56: 2/2 P3/confirmed/to_l3 (both cache-truncated sections noted in biggest_gap)
 - 抽查 0 篇（2×10% 取整 0，欠账滚存）
 - 池 to_l3 (7d) = 1 + 2 = 3
+
+## 2026-11-22 day shift (glm-5.3)
+- Pool (7d) = 1 (<3): only 2510.11977 HAL (editorial-passed twice). Skipped selection-021.
