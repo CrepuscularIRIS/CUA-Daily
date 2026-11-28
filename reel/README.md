@@ -275,3 +275,17 @@
 | [2611.25387 TuringSpace](2611.25387/poster.png) | P3 | capability / F2,F5 | simulated_environment_fidelity / spatial_action_grounding | 空间 CAPTCHA 可猜或漏 DOM：125 个程序化任务每种子生成新实例＋终态 checker，人类 94.1 vs GPT-6 Astra 74.1、GUI agents 全军 ≤3.5；5.5 万 oracle 轨迹训 9B 达 33.1 超 Kimi K3，7/7 OOD 上涨而 ReCAP 反向 ≤1.6%——学空间能带会常规，练常规教不会空间 | 浅纸色验证馆＋五类空间能力卡（时空最难 52.0）＋九行榜（人类→UI-TARS 0.5）＋训练馆与三重防泄漏＋方向性迁移双段条＋评测口径 KPI＋边界卡 | ready |
 
 选择过程见 [selection-020.md](../research/scoring/runs/gui-rolling-20261023-01/selection-020.md)。二十期合计 **61篇**（rolling run **42篇**）。本期两种不同版式，分别1500×2880、1500×2820；两份PDF均单页。已实际打开最终PNG分段裁图完成QA（每张画布预检一次达标，不消耗重做额度；0 重做 0 fail）。各目录包含PNG/PDF、SOURCE.md、QA.md及本地可编辑poster.html；HTML/assets沿用既有忽略规则。
+
+---
+
+# 第二十一期 — gui-rolling-20261023-01 增量轮（2026-11-28 · 3 篇）
+
+当日池 12 篇（P3/confirmed/to_l3，7 天窗口，全部未发布；L2 记录在 inc-l2-57/58/59/60），另 2 篇（2611.20488 EVIDENT、2611.20772 DroidPrefill）已在 selection-017 发布、不计入候选。12 篇均按缓存全文核对（20753/30962 另有未截断全文），L2 字段与原文逐项一致，无 correction。实际执行模型 **glm-5.4[1m]**，单席串行，不冒称旧提示词中的 Opus 5.5。终选 3 篇：MobileGrail（端侧护栏：unsafe/block 双标签＋后端可验证环境校准干预时机，库内首张护栏/on-device 防御机制）、IDEA（开放权重 GUI agent 的参数化后门逐步审计：意图—证据支配反转，库内无子卡覆盖的新威胁面）、MobileWeave（程序优先的依赖链接任务合成：同预算对照证明依赖边本身是教会"组合"的训练信号）。排除 9：AdaptiveVPI / How Complete / CUA-SEE / OS-Omni / ICLWorld / EgoUseBench / GlassGround / StatePortal / UIAnchor（理由见 selection-021），不改其 L2。
+
+| paper | 档位 | q3 / 族 | 主卡 | 问题一句话 | 版式骨架 | QA |
+|---|---|---|---|---|---|---|
+| [2611.29847 MobileGrail](2611.29847/poster.png) | P3 | capability / F4,F2 | injection_defense_isolation / verifiable_execution_reward | 端侧 2B 护栏把"违规动作（commit 步）"与"干预决定（窗口内任一步）"拆开：MobileVeto 上 EIR 76.2 vs 提示版骨干 64.5、过早干预 58.6→5.2、良性误拦 75.7→15.7；GhostEI 在线 FAS 13→3 且 TC 48→58（PAS 12→18，VR 只降 7.6）；Snapdragon 8 Elite Q4_0 中位 4.70 s（护栏单次调用）。基准确为作者自建、OS-Sentinel 基线异常、2B 仍落后云教师 19.3 点 | 深蓝灰道闸时间轴（三轨：安全/干预/奖励）＋递归状态卡＋训练四格＋Table 1 全表内嵌条＋消融/在线双栏＋端侧时延表＋边界卡 | ready（程序化实检，pending_visual_qa） |
+| [2611.24102 IDEA](2611.24102/poster.png) | P3 | capability / F4,F2 | injection_defense_isolation / environmental_injection_attacks（子卡 unassigned：权重侧后门） | 被植入后门的开放权重检查点干净验收通过、触发器出现才劫持：不看触发器、只用权重＋干净辅助集，意图反事实探测＋区域因果审计＋存在度门控 conformal——Qwen2.5-VL-3B 五族 TPR@1% 均值 0.972/最差 0.898（最佳基线 0.894/0.580），干净步开销 9–10%；两个盲测受害者上均非最佳但都 ≥0.88；FPR 保证是边缘的 | 淡紫灰坐标纸＋一次审计流程图＋u–v 象限示意＋五族触发表＋Table 2 热力表＋盲测/FPR 双栏＋开销与校准表＋边界卡 | ready（程序化实检，pending_visual_qa） |
+| [2611.23860 MobileWeave](2611.23860/poster.png) | P3 | judgment / F3,F1 | exploration_driven_task_synthesis / verifiable_execution_reward | 任务先合成为可执行程序再写指令：类型化能力图＋显式值/对象依赖＋原生执行验证，指令与检查同源；同教师同 600 轨迹直接生成 29.2 vs 38.0；在 42 个"组成部分都会却串不成"的组合任务上，加 200 条独立目标轨迹 9.2→40.8，加 200 条依赖链接 60.1——依赖边再加 19.3 点；MobileGym 16.5→43.2，三个 Env OOD 基准 +8.6/+21.3/+17.6 | 麻布经纬管线图（能力图→程序 DAG→原生验证→同源任务）＋组合程序双线色示意＋主结果表与 Table 1 对照＋构造消融＋组合缺口阶梯＋子目标级失败类型条＋恢复/迁移双栏＋边界卡 | ready（程序化实检，pending_visual_qa） |
+
+选择过程见 [selection-021.md](../research/scoring/runs/gui-rolling-20261023-01/selection-021.md)。**实数复核**：二十期目录与 README 行均为 60 篇（rolling run 41 篇），上期头部"61/42"系 selection-020 发布 2 篇却按 58→61 记账多计 1；本期按目录实数更新：二十一期合计 **63篇**（rolling run **44篇**）。本期三种不同版式，分别 2000×2880、1800×3300、1600×3070；三份 PDF 均单页。本期执行模型无图像输入，视觉 QA 以程序化三件套（姊妹仓 reel/qa-geo.js、qa-extra.js、qa-blank.py，另加 SVG 文字重叠/越界检查）在终版渲染结果上实检通过，记 pending_visual_qa；每张画布预检调整不计重做，0 重做 0 fail。各目录包含 PNG/PDF、SOURCE.md、QA.md 及本地可编辑 poster.html；HTML/assets 沿用既有忽略规则。
