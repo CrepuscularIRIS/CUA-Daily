@@ -446,3 +446,10 @@
 - 本班 L2 终态（26 篇）：to_l3 14、park 11、to_l2 1（2611.32332 无 HTML 版仅摘要）；其中 20488、20772 已发布，新增可选题 12。
 - 漏检抽查：seed 20261128，名额 2，池 2，抽中 2611.24115、2611.30983（均无 P3 漏检）。
 - 当日池 to_l3（7 天窗口）= 12；老积压 99。
+
+## 2026-12-01 patrol + day shift (glm-5.4[1m])
+- Digest 91f28da (+16 candidates): ingest 16 → corpus 4254→4270 (queue/2026-12-01-1406); L1 inc-l1-104 16/16 (14 to_l2, 1 park 38462 vertical_port P1, 1 OOS 41879 综述)
+- L2 inc-l2-61 (7): 0 to_l3; 35786/36290/36377/36988 P3/pending_experiment/park (架构 vs 数据未分离、离线评测、单次运行、SCM 未量化); 35506/35635 P3/pending_method/park (评分/匹配小节截断); 35800 P2/needs_material
+- L2 inc-l2-62 (8): 3 P3/confirmed/to_l3 (38080 VAD-Bench, 39728 CommitJIT, 41659 ScreenSpot-Efficiency/H-GATE); 39550 P3→P2/incremental (6.4→43.0 是相对无 SFT 基座); 38462 audit 维持 P1/park; 39246/41263/41444 park
+- 抽查 seed 20261201 → 2611.38462 维持 P1/park，无漏检
+- Day shift selection-024: 2611.34466 EgoUseBench 发布 (C-023-1 收窄口径；ready 66→67)
