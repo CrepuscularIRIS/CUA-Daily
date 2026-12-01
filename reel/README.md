@@ -303,3 +303,15 @@
 | [2611.33760 GlassGround](2611.33760/poster.png) | P3 | judgment / F3 | high_resolution_target_localisation / online_evaluation_methodology | 截图全屏显示在原手机上再由 4 种可穿戴设备 × 4 种光照拍摄、GUI 状态/指令/目标固定：十个开源模型均值 Clean 94.8 → Resized 85.4 → Warped 77.7 → Physical 48.5，最后一步占 29.2；像素来源 29.2–31.7 pp vs 呈现方式 14.7–17.1 pp；截图排名不代表相机排名（极差 4.3→16.3 pp，Qwen3.8-27B 垫底→第一）；ReGround 48.5→59.4 但 Warped→Physical 差距 29.2 vs 30.5，几何矫正到 Oracle 63.1 仍低 Clean 31 点；PairDistill +9.4/+12.2（SFT 已占 +5.4/+7.6），未见设备 +8.7/+13.9、iOS +8.9/+12.1，叠加放大 69.6/64.4 未封口；单步静态 grounding、offline | 浅薄荷＋石油绿"观测级联"：配对构造四步流程＋四段观测级联条（附分解）＋十模型 Clean–Physical 哑铃图＋ReGround / 矫正双栏＋PairDistill 五级阶梯表与迁移注＋边界卡 | ready（程序化实检，pending_visual_qa） |
 
 选择过程见 [selection-022.md](../research/scoring/runs/gui-rolling-20261023-01/selection-022.md)。**实数复核**：二十一期目录与 README 行均为 63 篇（rolling run 44 篇），本期按目录实数更新：二十二期合计 **66篇**（rolling run **47篇**）。本期三种不同版式，分别 1700×2460、1700×2975、1600×2592；三份 PDF 均单页。本期执行模型无图像输入，视觉 QA 以程序化三件套（姊妹仓 reel/qa-geo.js、qa-extra.js、qa-blank.py，另加 SVG 文字重叠/越界与文字越出矩形检查）在终版渲染结果上实检通过，记 pending_visual_qa；每张画布预检调整不计重做，0 重做 0 fail。各目录包含 PNG/PDF、SOURCE.md、QA.md 及本地可编辑 poster.html；HTML/assets 沿用既有忽略规则。
+---
+
+# 第二十三期 — gui-rolling-20261023-01 增量轮（2026-12-01 · 1 篇 · selection-024）
+
+当日池 6 篇（P3/confirmed/to_l3，7 天窗口，全部未发布；即 selection-023 复核过的同 6 篇；L2 记录在 inc-l2-57/58/59/60 及 C-023-1 修订版 inc-l2-58-rev1-34466）。2611.20488 EVIDENT、2611.20772 DroidPrefill 已在 selection-017 发布、未重选；老积压 99 篇未纳入。6 篇均按缓存核对（20753/30962 另有未截断全文；34466 全缓存逐段读完并逐数复算），L2 字段与原文一致，无 correction。实际执行模型 **glm-5.4[1m]**，单席串行，不冒称旧提示词中的 Opus 5.5。终选 1 篇：EgoUseBench（selection-023 第二备选，C-023-1 修订落地、重议条件满足；按收窄口径制作——汇总落差 22.7 点里 21.9 来自第一人称指称 grounding、执行中演化只再掉 0.8，特有损失集中在 Refresh–Replace / Wake-up 子类，主导失败类是 Intent Continuity 与 Linking；Clarify 为 oracle 回复等作边界）。排除 5：ICLWorld / CUA-SEE / UIAnchor / AdaptiveVPI / OS-Omni（理由见 selection-024），不改其 L2；selection-023 终选 0、未立期。
+
+| paper | 档位 | q3 / 族 | 主卡 | 问题一句话 | 版式骨架 | QA |
+|---|---|---|---|---|---|---|
+| [2611.34466 EgoUseBench](2611.34466/poster.png) | P3 | judgment / F4,F2 | online_evaluation_methodology / agent_initiated_user_interaction | 同一 200 任务三设置配对：CU 86.1 → Offline 64.2 → Online 63.4（六模型均值），22.7 点落差里 21.9 是从录像 grounding 指称、执行中演化只再掉 0.8；演化特有损失集中在 Refresh–Replace（4/6 模型下降、Doubao −33.4、Kimi −20.0）与 Wake-up（98 Graft 任务三模型一致低于 Concurrent，DeepSeek −20.4）；§4.6 主导失败类是 Intent Continuity（Terra/DeepSeek 45.7%）与 Context Grounding/Linking（Kimi/qwen 50.0%），Execution Adaptation 无占比；Clarify 回复为固定 oracle 答案、每条件单次运行、本地克隆站 | 炭黑琥珀"拆账台"：三设置机制图（式 (1) 可接受集移动 + 三类更新芯片）+ 落差瀑布 + 逐模型表 + 子类 Δ 发散条网格（9 子类 × 6 模型 + 均值）+ 三条件小多图（Arrival / Retention / Cue）+ Figure 5 / Table 4 双注 + 失败分类三条 + 边界卡 | ready（程序化实检，pending_visual_qa） |
+
+选择过程见 [selection-024.md](../research/scoring/runs/gui-rolling-20261023-01/selection-024.md)。**实数复核**：二十二期目录与 README 行均为 66 篇（rolling run 47 篇），本期按目录实数更新：二十三期合计 **67篇**（rolling run **48篇**）。本期一种版式，1600×3772；PDF 单页。本期执行模型无图像输入，视觉 QA 以程序化三件套（姊妹仓 reel/qa-geo.js、qa-extra.js、qa-blank.py，另加 SVG 文字重叠/越界/越出面板、条内标签、元素越出内容盒与 PNG 四边像素边距检查）在终版渲染结果上实检通过，记 pending_visual_qa；判终版前的画布预检调整不计重做，0 重做 0 fail。各目录包含 PNG/PDF、SOURCE.md、QA.md 及本地可编辑 poster.html；HTML/assets 沿用既有忽略规则。
+
