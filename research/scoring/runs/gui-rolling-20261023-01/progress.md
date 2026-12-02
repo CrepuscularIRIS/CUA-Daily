@@ -453,3 +453,9 @@
 - L2 inc-l2-62 (8): 3 P3/confirmed/to_l3 (38080 VAD-Bench, 39728 CommitJIT, 41659 ScreenSpot-Efficiency/H-GATE); 39550 P3→P2/incremental (6.4→43.0 是相对无 SFT 基座); 38462 audit 维持 P1/park; 39246/41263/41444 park
 - 抽查 seed 20261201 → 2611.38462 维持 P1/park，无漏检
 - Day shift selection-024: 2611.34466 EgoUseBench 发布 (C-023-1 收窄口径；ready 66→67)
+
+## 2026-12-02 patrol + day shift (glm-5.4[1m])
+- Digest 9780416 (+7 candidates): ingest 7 → corpus 4270→4277 (queue/2026-12-02-1448); L1 inc-l1-105 7/7 (6 to_l2, 1 park 00173 vertical_port P1)
+- L2 inc-l2-63 (7): 0 to_l3; 00870 HybridSpec P3→P2/incremental (Q4 partial); 00985 Manina P2→P1/vertical_port (C05 本身 screenshot-only); 02298 WebRelay P3/pending_material/park (judge 人工核对与迁移表未缓存); 00802 WDM P3/pending_experiment/park (全离线轨迹审计); 01720 PéPITE P2/park (Q4 fits); 02456 InSite-Bench P3→OOS/exclude (无截图感知面，Bash+外部 API)
+- 抽查 seed 20261202 → 2612.00173 维持 P1/park，无漏检
+- Day shift selection-025: 38080/39728/41659 发布 (ready 67→70); C-025-1 (41659 最佳模型 Acc 18.4→42.2)、C-025-2 (39728 升级率 88.5%→86.5%) 修订落档
