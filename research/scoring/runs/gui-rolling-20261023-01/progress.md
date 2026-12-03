@@ -459,3 +459,9 @@
 - L2 inc-l2-63 (7): 0 to_l3; 00870 HybridSpec P3→P2/incremental (Q4 partial); 00985 Manina P2→P1/vertical_port (C05 本身 screenshot-only); 02298 WebRelay P3/pending_material/park (judge 人工核对与迁移表未缓存); 00802 WDM P3/pending_experiment/park (全离线轨迹审计); 01720 PéPITE P2/park (Q4 fits); 02456 InSite-Bench P3→OOS/exclude (无截图感知面，Bash+外部 API)
 - 抽查 seed 20261202 → 2612.00173 维持 P1/park，无漏检
 - Day shift selection-025: 38080/39728/41659 发布 (ready 67→70); C-025-1 (41659 最佳模型 Acc 18.4→42.2)、C-025-2 (39728 升级率 88.5%→86.5%) 修订落档
+
+## 2026-12-03 patrol + day shift (glm-5.4[1m])
+- Digest 9c8ed3d (+4 candidates): ingest 4 → corpus 4277→4281 (queue/2026-12-03-1345); L1 inc-l1-106 4/4 (全 to_l2)
+- L2 inc-l2-64 (4): 0 to_l3; 02758 AgOS P3→P2/incremental/pending_material (三臂不能隔离路由器, 遥测为 motivational); 02927 CUAnything P3/pending_material/park (Q1 升 measured_own; 配对差距被步数上限混淆, 回放指标未缓存); 04357 GPL P3/pending_experiment/park (头条模型无同数据 SFT 对照); 02762 SparseGUI P2/park (非 vertical_port: 冻结骨干+复用索引器有消融, 但 DSA 未作基线)
+- 抽查 floor(10%×4)=0，池 0
+- Day shift selection-026: 0 发布 (5 篇连续五期落选, 理由复核成立); C-026-1 (32649 ICLWorld facts 机器人 Avg 26.0/28.0) 修订落档
