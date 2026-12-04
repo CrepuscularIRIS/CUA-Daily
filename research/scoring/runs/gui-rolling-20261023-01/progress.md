@@ -465,3 +465,9 @@
 - L2 inc-l2-64 (4): 0 to_l3; 02758 AgOS P3→P2/incremental/pending_material (三臂不能隔离路由器, 遥测为 motivational); 02927 CUAnything P3/pending_material/park (Q1 升 measured_own; 配对差距被步数上限混淆, 回放指标未缓存); 04357 GPL P3/pending_experiment/park (头条模型无同数据 SFT 对照); 02762 SparseGUI P2/park (非 vertical_port: 冻结骨干+复用索引器有消融, 但 DSA 未作基线)
 - 抽查 floor(10%×4)=0，池 0
 - Day shift selection-026: 0 发布 (5 篇连续五期落选, 理由复核成立); C-026-1 (32649 ICLWorld facts 机器人 Avg 26.0/28.0) 修订落档
+
+## 2026-12-04 patrol + day shift (glm-5.4[1m])
+- Digest 10ad494 (+5 candidates): ingest 5 → corpus 4281→4286 (queue/2026-12-04-1345); L1 inc-l1-107 5/5 (全 to_l2)
+- L2 inc-l2-65 (5): 2 P3/confirmed/to_l3 (05569 SPACE See-Plan-Act 信用分配, 05190 Afterglow VEP 后门检测); 06078 HealthOpsBench P3→P1/vertical_port (模拟应用+检查器只换领域); 06285 FireAnt P3/pending_material/park (API 未暴露信息无完成路径, 端侧数字未缓存); 05094 FoveaFocus P2/park
+- 抽查 floor(10%×5)=0，池 0
+- Day shift selection-027: 0 发布 (5 篇连续六期落选); C-027-1 (29268 AdaptiveVPI q3_loss 仅 WARD 放行) 修订落档; 单席建议五篇转 park 并记回池触发条件（待总控执行）
