@@ -471,3 +471,4 @@
 - L2 inc-l2-65 (5): 2 P3/confirmed/to_l3 (05569 SPACE See-Plan-Act 信用分配, 05190 Afterglow VEP 后门检测); 06078 HealthOpsBench P3→P1/vertical_port (模拟应用+检查器只换领域); 06285 FireAnt P3/pending_material/park (API 未暴露信息无完成路径, 端侧数字未缓存); 05094 FoveaFocus P2/park
 - 抽查 floor(10%×5)=0，池 0
 - Day shift selection-027: 0 发布 (5 篇连续六期落选); C-027-1 (29268 AdaptiveVPI q3_loss 仅 WARD 放行) 修订落档; 单席建议五篇转 park 并记回池触发条件（待总控执行）
+- 采纳 selection-027 池子评估：五篇连续六期落选候选（32649/30962/20753/29268/34232）转 park、priority high→medium，P3/confirmed 与 q1–q4 不变，回池触发条件写入各条 revision_note（.full.txt 入库 / 新版本 / 族占比阈值）
