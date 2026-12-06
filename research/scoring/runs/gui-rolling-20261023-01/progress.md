@@ -475,3 +475,6 @@
 
 ## 2026-12-05 day shift (glm-5.4[1m])
 - Pool (7d) = 2 (<3): only 2612.05569 SPACE / 2612.05190 Afterglow (both 12-04 L2). Skipped selection-028; no agent dispatched.
+
+## 2026-12-06 day shift (glm-5.4[1m])
+- Pool (7d) = 2 (<3): only 2612.05569 SPACE / 2612.05190 Afterglow (12-04 L2; no new collect 12-05/12-06). Skipped selection-028; no agent dispatched.
