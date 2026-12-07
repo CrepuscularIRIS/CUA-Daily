@@ -478,3 +478,9 @@
 
 ## 2026-12-06 day shift (glm-5.4[1m])
 - Pool (7d) = 2 (<3): only 2612.05569 SPACE / 2612.05190 Afterglow (12-04 L2; no new collect 12-05/12-06). Skipped selection-028; no agent dispatched.
+
+## 2026-12-07 patrol + day shift (glm-5.4[1m])
+- Digest 432ab25 (+6 candidates): ingest 6 → corpus 4286→4292 (queue/2026-12-07-1345); L1 inc-l1-108 6/6 (5 to_l2, 1 park 07418 vertical_port P1)
+- L2 inc-l2-66 (6): 2 P3/confirmed/to_l3 (07265 Confidently Wrong verifier 审计, 07560 CORA 独立修复 agent); 07271 MobileWorld-Safety P3/pending_experiment/park (语义验证器未对人工标注); 07418 PACE P1→P2/open_failure (抽查篇, LFS 有受控对照; 仍 park); 06972 P2/pending_material/park; 07780 P3→P2/incremental/park (与 Kodandaram 2026a 重叠, 是否 prior_solved 待 2026a 原文)
+- 抽查 seed 20261207 → 2612.07418 改判 P1→P2（未升 L3）
+- Day shift selection-028: 0 发布 (当日池 2 < 3, 跳过)
