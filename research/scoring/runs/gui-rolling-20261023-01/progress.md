@@ -484,3 +484,9 @@
 - L2 inc-l2-66 (6): 2 P3/confirmed/to_l3 (07265 Confidently Wrong verifier 审计, 07560 CORA 独立修复 agent); 07271 MobileWorld-Safety P3/pending_experiment/park (语义验证器未对人工标注); 07418 PACE P1→P2/open_failure (抽查篇, LFS 有受控对照; 仍 park); 06972 P2/pending_material/park; 07780 P3→P2/incremental/park (与 Kodandaram 2026a 重叠, 是否 prior_solved 待 2026a 原文)
 - 抽查 seed 20261207 → 2612.07418 改判 P1→P2（未升 L3）
 - Day shift selection-028: 0 发布 (当日池 2 < 3, 跳过)
+
+## 2026-12-08 patrol + day shift (glm-5.4[1m])
+- Digest 0cd1a0c (+7 candidates, 2 updates): ingest 6 → corpus 4292→4298 (queue/2026-12-08); L1 inc-l1-109 6/6 (全 to_l2)
+- L2 inc-l2-67 (6): 1 P3/confirmed/to_l3 (11116 ClickWise 拒答训练的 GUI 模型 Missing 拒答 41.9% vs Blocked/Disabled ≈0%, Ground-then-Judge 同模型二次调用 15.3→48.0); 11711 ADM P3/pending_material/to_l2 (Fig. 4 同数据对照未缓存); 08483 DeepWork P3/pending_material/to_l2 (检查器双向校验、§5/§7/§8 未缓存); 11614 WebArena-Drift/MemoryRepair P3→P2/incremental/park (修复增益与仅删陈旧记忆几乎相同); 08556 GUI-Geass P2/park (headline −40% token 不含选择器, 含后 −27~−39%); 08451 EffiMem P2/pending_experiment/park (录屏回放非闭环, 完成度 7.5–10% 地板)
+- 抽查 floor(10%×6)=0，池 0
+- Day shift selection-028 (a7c4696): 07265 Confidently Wrong / 07560 CORA / 05190 Afterglow 发布 (ready 70→73); 05569 SPACE 落选 (与在库 PACT 同轴, 回池触发已写入); C-028-1 (05190, d296631) / C-028-2 (07560, f03fcf7) 修订落档
