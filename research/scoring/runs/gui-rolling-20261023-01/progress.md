@@ -490,3 +490,9 @@
 - L2 inc-l2-67 (6): 1 P3/confirmed/to_l3 (11116 ClickWise 拒答训练的 GUI 模型 Missing 拒答 41.9% vs Blocked/Disabled ≈0%, Ground-then-Judge 同模型二次调用 15.3→48.0); 11711 ADM P3/pending_material/to_l2 (Fig. 4 同数据对照未缓存); 08483 DeepWork P3/pending_material/to_l2 (检查器双向校验、§5/§7/§8 未缓存); 11614 WebArena-Drift/MemoryRepair P3→P2/incremental/park (修复增益与仅删陈旧记忆几乎相同); 08556 GUI-Geass P2/park (headline −40% token 不含选择器, 含后 −27~−39%); 08451 EffiMem P2/pending_experiment/park (录屏回放非闭环, 完成度 7.5–10% 地板)
 - 抽查 floor(10%×6)=0，池 0
 - Day shift selection-028 (a7c4696): 07265 Confidently Wrong / 07560 CORA / 05190 Afterglow 发布 (ready 70→73); 05569 SPACE 落选 (与在库 PACT 同轴, 回池触发已写入); C-028-1 (05190, d296631) / C-028-2 (07560, f03fcf7) 修订落档
+
+## 2026-12-09 patrol + day shift (glm-5.4[1m])
+- Digest bcfb2c9 (+4 candidates, 3 updates): ingest 3 → corpus 4298→4301 (queue/2026-12-09-1344); L1 inc-l1-110 3/3 (全 to_l2)
+- L2 inc-l2-68 (3): 1 P3/confirmed/to_l3 (12163 LookAgain-CUA 观察边界: 成功率增益约半来自交互式 RL, 省调用 −31%/成本 −46% 全来自边界监督; RL 任务为 CUA-Gym 合成任务非 OSWorld 题); 13085 WebLinker P2/park (建图站点与评测同批, 基线同环境受控+人工审计); 12383 Forth-and-Back P2/park (归因未对人工根因验证, 此前已有 Who&When 等失败归因工作)
+- 材料: 三篇 core; L2 席对 12163/13085/12383 的 §2/§4.3/附录经 arXiv HTML 在线补读（未写缓存, 已记入 biggest_gap）
+- 抽查 floor(10%×3)=0，池 0
