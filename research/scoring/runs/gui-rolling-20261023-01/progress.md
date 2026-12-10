@@ -496,3 +496,9 @@
 - L2 inc-l2-68 (3): 1 P3/confirmed/to_l3 (12163 LookAgain-CUA 观察边界: 成功率增益约半来自交互式 RL, 省调用 −31%/成本 −46% 全来自边界监督; RL 任务为 CUA-Gym 合成任务非 OSWorld 题); 13085 WebLinker P2/park (建图站点与评测同批, 基线同环境受控+人工审计); 12383 Forth-and-Back P2/park (归因未对人工根因验证, 此前已有 Who&When 等失败归因工作)
 - 材料: 三篇 core; L2 席对 12163/13085/12383 的 §2/§4.3/附录经 arXiv HTML 在线补读（未写缓存, 已记入 biggest_gap）
 - 抽查 floor(10%×3)=0，池 0
+
+## 2026-12-10 patrol + day shift (glm-5.4[1m])
+- Digest 3f1f2cd (+5 candidates): ingest 5 → corpus 4301→4306 (queue/2026-12-10-1344); L1 inc-l1-111 5/5 (全 to_l2)
+- L2 inc-l2-69 (5): 3 P3/confirmed/to_l3 (14401 Safety Gates 同分布风险保证 500 次校准抽样、偏移下失效已量化; 15112 What You Type Is What Leaks 通道/观察者诊断隔离, Rule 1 只关模型用户通道、服务器通道须 Rule 2; 04217 ShellOrScreen 提醒臂 44.0% vs 事实 67.9% vs 真意 82.2%——缺口在情境事实与用户真意而非操作界面); 14921 SG-GRPO P2/park (零信号 72.0→88.2%, 增益中等、全离线); 14957 Whose Efficiency Counts P3→P2/incremental/park (scale/profile 分解仅为 reciprocal-duration 型恒等式)
+- 抽查 floor(10%×5)=0，池 0
+- Day shift selection-029: 当日池 3 篇 (12163/11116/05569), 进行中
