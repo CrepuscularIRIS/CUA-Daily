@@ -502,3 +502,9 @@
 - L2 inc-l2-69 (5): 3 P3/confirmed/to_l3 (14401 Safety Gates 同分布风险保证 500 次校准抽样、偏移下失效已量化; 15112 What You Type Is What Leaks 通道/观察者诊断隔离, Rule 1 只关模型用户通道、服务器通道须 Rule 2; 04217 ShellOrScreen 提醒臂 44.0% vs 事实 67.9% vs 真意 82.2%——缺口在情境事实与用户真意而非操作界面); 14921 SG-GRPO P2/park (零信号 72.0→88.2%, 增益中等、全离线); 14957 Whose Efficiency Counts P3→P2/incremental/park (scale/profile 分解仅为 reciprocal-duration 型恒等式)
 - 抽查 floor(10%×5)=0，池 0
 - Day shift selection-029: 当日池 3 篇 (12163/11116/05569), 进行中
+
+## 2026-12-11 patrol + day shift (glm-5.4[1m])
+- Digest 3d78280 (+3 candidates, 1 update): ingest 2 → corpus 4306→4308 (queue/2026-12-11-1414); L1 inc-l1-112 2/2 (全 to_l2)
+- L2 inc-l2-70 (2): 2 P3/confirmed/to_l3 (15715 ProvDOM 收益归因到按 provenance 执行而非相关性过滤; 标准防御只对比 UCM、无针对防御本身的自适应攻击, 样本小且分母反推; 16433 截图 vs 文本记忆基准审计 归因对照基本把轨迹上下文与条目像素分开; 只有一名标注者); 入库遇 arXiv 429 并行三仓重试 9 次均失败 → 改串行+长退避后通过
+- 抽查 floor(10%×2)=0，池 0
+- Day shift selection-030: 当日池 4 篇 (14401/15112/04217/05569), 进行中
