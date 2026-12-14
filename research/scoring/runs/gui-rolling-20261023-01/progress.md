@@ -516,3 +516,7 @@
 ## 2026-12-13 patrol + day shift (glm-5.4[1m])
 - 12-12 12:17 → 12-13 06:17 四班无 collect 提交、差分 0; inbox_unique=108, corpus 4308
 - 当日池 2 篇 (15715 ProvDOM / 16433 截图 vs 文本记忆审计, 12-11 新进) <3 → 日班跳过 (连续第 2 天); 两篇批文件 12-18 滑出 7 天窗口
+
+## 2026-12-14 patrol + day shift (glm-5.4[1m])
+- Digest 36ecf11 (+4 candidates, 1 update): ingest 3 → corpus 4308→4311 (queue/2026-12-14-1345); L1 inc-l1-113 3/3 (全 to_l2: 17885 DashWorld P3, 18323 ColorGUI / 17984 PACE P2 封顶)
+- 当日池 2 篇 (15715/16433) <3, lead 授权小池编辑 → Day shift selection-031 (770a7ba): 发布 15715 ProvDOM、16433 Screenshot or Text Memory (重做 0), ready 78→80
