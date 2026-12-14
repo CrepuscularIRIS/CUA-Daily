@@ -520,3 +520,5 @@
 ## 2026-12-14 patrol + day shift (glm-5.4[1m])
 - Digest 36ecf11 (+4 candidates, 1 update): ingest 3 → corpus 4308→4311 (queue/2026-12-14-1345); L1 inc-l1-113 3/3 (全 to_l2: 17885 DashWorld P3, 18323 ColorGUI / 17984 PACE P2 封顶)
 - 当日池 2 篇 (15715/16433) <3, lead 授权小池编辑 → Day shift selection-031 (770a7ba): 发布 15715 ProvDOM、16433 Screenshot or Text Memory (重做 0), ready 78→80
+- L2 inc-l2-71 (3): 17885 DashWorld P3/pending_material/to_l2 (评分机制 change facts E/T 分列 + preservation 分开计分 + Copy input 对照超出换域, 但 §3.6 judge 身份不可见); 18323 ColorGUI P2/park (整包对比无组件隔离, SOP 收益在 ORM 选出的任务上测得且 ORM 标签 ≥40% 假阳性); 17984 PACE P2/pending_experiment/park (无条件 zoom 掉点只靠被引, WSR 仲裁只多 +0.25/+1.04pp)
+- 抽查 floor(10%×3)=0, 池 0
