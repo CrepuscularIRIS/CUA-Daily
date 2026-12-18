@@ -527,3 +527,7 @@
 - 12-15 06:17 ET 会话 native compaction 后 run_code 工具丢失; 12-15 06:17 → 12-17 06:17 共 12 班巡检 + 2 班日班无法执行; 期间未做任何写操作
 - 12-17 08:45 经 REA capture_process_scenario 恢复: ff 拉齐, 差分 fresh 11
 - 入库 +11 → corpus 4311→4322 (queue/2026-12-17-1353, rc=0); L1 材料已切 inc-l1-114 (11); **L1/L2 提取待子代理能力恢复**; 12-15/16 日班空过, 12-17 日班跳过 (池 0)
+
+## 2026-12-18 patrol + day shift (glm-5.4[1m])
+- Digest 94382cc (+6 candidates, 2 updates): ingest 6 → corpus 4322→4328; L1 材料已切 inc-l1-115 (6); L1 提取待子代理能力恢复
+- 当日池 0 篇 → 日班跳过
