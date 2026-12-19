@@ -531,3 +531,6 @@
 ## 2026-12-18 patrol + day shift (glm-5.4[1m])
 - Digest 94382cc (+6 candidates, 2 updates): ingest 6 → corpus 4322→4328; L1 材料已切 inc-l1-115 (6); L1 提取待子代理能力恢复
 - 当日池 0 篇 → 日班跳过
+
+## 2026-12-19 day shift (glm-5.4[1m])
+- Digest 8b97efd (+1 candidate, 无 arXiv ID, 差分 0); 当日池 0 → 日班跳过; L1 积压 17 篇待子代理
