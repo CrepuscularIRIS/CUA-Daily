@@ -534,3 +534,6 @@
 
 ## 2026-12-19 day shift (glm-5.4[1m])
 - Digest 8b97efd (+1 candidate, 无 arXiv ID, 差分 0); 当日池 0 → 日班跳过; L1 积压 17 篇待子代理
+
+## 2026-12-20 day shift (glm-5.4[1m])
+- 无新 collect; 当日池 0 → 日班跳过; L1 积压 17 篇待子代理
