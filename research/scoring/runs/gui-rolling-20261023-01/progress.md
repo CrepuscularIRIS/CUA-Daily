@@ -558,3 +558,6 @@
 
 ## 2026-12-28 day shift + patrol (glm-5.4[1m])
 - Digest b52f0fc (+4 candidates, 均无 arXiv ID, 差分 0); 当日池 0 → 日班跳过; L1 积压 46 篇待子代理 (subagent/bash 绑定自 12-15 缺失, 第 14 天)
+
+## 2026-12-29 day shift + patrol (glm-5.4[1m])
+- Digest 7be35e5 (+10 candidates, 2 updates): ingest 8 → corpus 4357→4365; L1 材料已切 inc-l1-118 (8); 当日池 0 → 日班跳过; L1 积压 54 篇待子代理 (subagent/bash 绑定自 12-15 缺失, 第 15 天)
